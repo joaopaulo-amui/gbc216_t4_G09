@@ -1,0 +1,3088 @@
+{
+  "schema_version": "1.0",
+  "source_dataset": "CRDLD v3.0 (LabelMe JSON 6.3.1)",
+  "coordinate_system": {
+    "origin": "top-left (0, 0)",
+    "indexing": "0-based floating-point pixels [x, y]",
+    "x_range": "[0, width - 1]",
+    "y_range": "[0, height - 1]",
+    "row_direction": "bottom-to-top (start_point near camera, end_point near horizon)",
+    "default_mask_line_width_px": 6,
+    "notes": "Algumas imagens possuem pontos levemente fora das bordas (ex.: y=-0.5 ou x=1280.4) preservados do LabelMe original; utilize 'points_clipped' se a métrica exigir pontos estritamente dentro da imagem."
+  },
+  "total_images": 15,
+  "images": [
+    {
+      "image_id": 0,
+      "arquivo": "Imagem_0.png",
+      "original_filename": "_Color_1653656138974.90551757812500.png",
+      "subset_crdld": "test/3",
+      "crop": "maize",
+      "cenario_dificuldade": "Média — Estágio inicial, palhada densa e baixa luz",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": false,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            596.662,
+            711.7857
+          ],
+          "end_point": [
+            644.6406,
+            32.9286
+          ],
+          "points": [
+            [
+              596.662,
+              711.7857
+            ],
+            [
+              637.7865,
+              188.9286
+            ],
+            [
+              637.7865,
+              48.3571
+            ],
+            [
+              644.6406,
+              32.9286
+            ]
+          ],
+          "points_clipped": [
+            [
+              596.662,
+              711.7857
+            ],
+            [
+              637.7865,
+              188.9286
+            ],
+            [
+              637.7865,
+              48.3571
+            ],
+            [
+              644.6406,
+              32.9286
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            17.492,
+            494.0714
+          ],
+          "end_point": [
+            624.0783,
+            36.3571
+          ],
+          "points": [
+            [
+              17.492,
+              494.0714
+            ],
+            [
+              624.0783,
+              36.3571
+            ]
+          ],
+          "points_clipped": [
+            [
+              17.492,
+              494.0714
+            ],
+            [
+              624.0783,
+              36.3571
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 3,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            1249.5134,
+            500.9286
+          ],
+          "end_point": [
+            670.3434,
+            38.0714
+          ],
+          "points": [
+            [
+              1249.5134,
+              500.9286
+            ],
+            [
+              701.1867,
+              74.0714
+            ],
+            [
+              666.9163,
+              58.6429
+            ],
+            [
+              670.3434,
+              38.0714
+            ]
+          ],
+          "points_clipped": [
+            [
+              1249.5134,
+              500.9286
+            ],
+            [
+              701.1867,
+              74.0714
+            ],
+            [
+              666.9163,
+              58.6429
+            ],
+            [
+              670.3434,
+              38.0714
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 4,
+          "shape_type": "linestrip",
+          "num_points": 3,
+          "start_point": [
+            1261.508,
+            248.9286
+          ],
+          "end_point": [
+            685.7651,
+            38.0714
+          ],
+          "points": [
+            [
+              1261.508,
+              248.9286
+            ],
+            [
+              740.5977,
+              63.7857
+            ],
+            [
+              685.7651,
+              38.0714
+            ]
+          ],
+          "points_clipped": [
+            [
+              1261.508,
+              248.9286
+            ],
+            [
+              740.5977,
+              63.7857
+            ],
+            [
+              685.7651,
+              38.0714
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 5,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            5.4973,
+            278.0714
+          ],
+          "end_point": [
+            589.8079,
+            43.2143
+          ],
+          "points": [
+            [
+              5.4973,
+              278.0714
+            ],
+            [
+              589.8079,
+              43.2143
+            ]
+          ],
+          "points_clipped": [
+            [
+              5.4973,
+              278.0714
+            ],
+            [
+              589.8079,
+              43.2143
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 1,
+      "arquivo": "Imagem_1.png",
+      "original_filename": "_Color_1653656977673.64257812500000.png",
+      "subset_crdld": "test/1",
+      "crop": "maize",
+      "cenario_dificuldade": "Alta — Plantas muito pequenas e alta textura de fundo",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": false,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            682.338,
+            698.0714
+          ],
+          "end_point": [
+            625.7918,
+            20.9286
+          ],
+          "points": [
+            [
+              682.338,
+              698.0714
+            ],
+            [
+              625.7918,
+              20.9286
+            ]
+          ],
+          "points_clipped": [
+            [
+              682.338,
+              698.0714
+            ],
+            [
+              625.7918,
+              20.9286
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            12.3514,
+            499.2143
+          ],
+          "end_point": [
+            610.3701,
+            17.5
+          ],
+          "points": [
+            [
+              12.3514,
+              499.2143
+            ],
+            [
+              610.3701,
+              17.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              12.3514,
+              499.2143
+            ],
+            [
+              610.3701,
+              17.5
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 3,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1271.7892,
+            458.0714
+          ],
+          "end_point": [
+            648.0676,
+            27.7857
+          ],
+          "points": [
+            [
+              1271.7892,
+              458.0714
+            ],
+            [
+              648.0676,
+              27.7857
+            ]
+          ],
+          "points_clipped": [
+            [
+              1271.7892,
+              458.0714
+            ],
+            [
+              648.0676,
+              27.7857
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 4,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1261.508,
+            250.6429
+          ],
+          "end_point": [
+            661.7758,
+            17.5
+          ],
+          "points": [
+            [
+              1261.508,
+              250.6429
+            ],
+            [
+              661.7758,
+              17.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              1261.508,
+              250.6429
+            ],
+            [
+              661.7758,
+              17.5
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 5,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            12.3514,
+            267.7857
+          ],
+          "end_point": [
+            596.662,
+            15.7857
+          ],
+          "points": [
+            [
+              12.3514,
+              267.7857
+            ],
+            [
+              596.662,
+              15.7857
+            ]
+          ],
+          "points_clipped": [
+            [
+              12.3514,
+              267.7857
+            ],
+            [
+              596.662,
+              15.7857
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 2,
+      "arquivo": "Imagem_2.png",
+      "original_filename": "_Color_1653906148117.01440429687500.png",
+      "subset_crdld": "test/1",
+      "crop": "sugar_beet",
+      "cenario_dificuldade": "Baixa (Referência) — Linhas bem definidas sob sol moderado",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": false,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "linestrip",
+          "num_points": 3,
+          "start_point": [
+            662.5891,
+            710.1212
+          ],
+          "end_point": [
+            561.5744,
+            30.522
+          ],
+          "points": [
+            [
+              662.5891,
+              710.1212
+            ],
+            [
+              583.2204,
+              94.009
+            ],
+            [
+              561.5744,
+              30.522
+            ]
+          ],
+          "points_clipped": [
+            [
+              662.5891,
+              710.1212
+            ],
+            [
+              583.2204,
+              94.009
+            ],
+            [
+              561.5744,
+              30.522
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "linestrip",
+          "num_points": 3,
+          "start_point": [
+            59.3873,
+            697.1353
+          ],
+          "end_point": [
+            551.4729,
+            39.1794
+          ],
+          "points": [
+            [
+              59.3873,
+              697.1353
+            ],
+            [
+              525.4977,
+              99.7806
+            ],
+            [
+              551.4729,
+              39.1794
+            ]
+          ],
+          "points_clipped": [
+            [
+              59.3873,
+              697.1353
+            ],
+            [
+              525.4977,
+              99.7806
+            ],
+            [
+              551.4729,
+              39.1794
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 3,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            27.6398,
+            385.4719
+          ],
+          "end_point": [
+            538.4853,
+            39.1794
+          ],
+          "points": [
+            [
+              27.6398,
+              385.4719
+            ],
+            [
+              538.4853,
+              39.1794
+            ]
+          ],
+          "points_clipped": [
+            [
+              27.6398,
+              385.4719
+            ],
+            [
+              538.4853,
+              39.1794
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 4,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1264.3478,
+            666.8347
+          ],
+          "end_point": [
+            574.562,
+            34.8507
+          ],
+          "points": [
+            [
+              1264.3478,
+              666.8347
+            ],
+            [
+              574.562,
+              34.8507
+            ]
+          ],
+          "points_clipped": [
+            [
+              1264.3478,
+              666.8347
+            ],
+            [
+              574.562,
+              34.8507
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 5,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1265.7909,
+            359.5
+          ],
+          "end_point": [
+            587.5496,
+            36.2936
+          ],
+          "points": [
+            [
+              1265.7909,
+              359.5
+            ],
+            [
+              587.5496,
+              36.2936
+            ]
+          ],
+          "points_clipped": [
+            [
+              1265.7909,
+              359.5
+            ],
+            [
+              587.5496,
+              36.2936
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 3,
+      "arquivo": "Imagem_3.png",
+      "original_filename": "_Color_1653906472564.36694335937500.png",
+      "subset_crdld": "test/5",
+      "crop": "sugar_beet",
+      "cenario_dificuldade": "Média — Falhas na linha (discontinuities)",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": false,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            666.9183,
+            710.1212
+          ],
+          "end_point": [
+            542.8145,
+            8.8788
+          ],
+          "points": [
+            [
+              666.9183,
+              710.1212
+            ],
+            [
+              612.0817,
+              72.3657
+            ],
+            [
+              603.4233,
+              55.0511
+            ],
+            [
+              542.8145,
+              8.8788
+            ]
+          ],
+          "points_clipped": [
+            [
+              666.9183,
+              710.1212
+            ],
+            [
+              612.0817,
+              72.3657
+            ],
+            [
+              603.4233,
+              55.0511
+            ],
+            [
+              542.8145,
+              8.8788
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            36.2982,
+            714.4499
+          ],
+          "end_point": [
+            518.2824,
+            7.4359
+          ],
+          "points": [
+            [
+              36.2982,
+              714.4499
+            ],
+            [
+              573.1189,
+              62.2655
+            ],
+            [
+              558.6883,
+              39.1794
+            ],
+            [
+              518.2824,
+              7.4359
+            ]
+          ],
+          "points_clipped": [
+            [
+              36.2982,
+              714.4499
+            ],
+            [
+              573.1189,
+              62.2655
+            ],
+            [
+              558.6883,
+              39.1794
+            ],
+            [
+              518.2824,
+              7.4359
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 3,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            10.323,
+            355.1713
+          ],
+          "end_point": [
+            502.4087,
+            3.1072
+          ],
+          "points": [
+            [
+              10.323,
+              355.1713
+            ],
+            [
+              506.7379,
+              81.023
+            ],
+            [
+              531.27,
+              42.0651
+            ],
+            [
+              502.4087,
+              3.1072
+            ]
+          ],
+          "points_clipped": [
+            [
+              10.323,
+              355.1713
+            ],
+            [
+              506.7379,
+              81.023
+            ],
+            [
+              531.27,
+              42.0651
+            ],
+            [
+              502.4087,
+              3.1072
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 4,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            1270.1201,
+            620.6623
+          ],
+          "end_point": [
+            577.4481,
+            16.0932
+          ],
+          "points": [
+            [
+              1270.1201,
+              620.6623
+            ],
+            [
+              675.5767,
+              79.5802
+            ],
+            [
+              620.7401,
+              44.9509
+            ],
+            [
+              577.4481,
+              16.0932
+            ]
+          ],
+          "points_clipped": [
+            [
+              1270.1201,
+              620.6623
+            ],
+            [
+              675.5767,
+              79.5802
+            ],
+            [
+              620.7401,
+              44.9509
+            ],
+            [
+              577.4481,
+              16.0932
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 5,
+          "shape_type": "linestrip",
+          "num_points": 3,
+          "start_point": [
+            1271.5631,
+            358.0571
+          ],
+          "end_point": [
+            606.3095,
+            21.8647
+          ],
+          "points": [
+            [
+              1271.5631,
+              358.0571
+            ],
+            [
+              724.6409,
+              72.3657
+            ],
+            [
+              606.3095,
+              21.8647
+            ]
+          ],
+          "points_clipped": [
+            [
+              1271.5631,
+              358.0571
+            ],
+            [
+              724.6409,
+              72.3657
+            ],
+            [
+              606.3095,
+              21.8647
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 4,
+      "arquivo": "Imagem_4.png",
+      "original_filename": "_Color_1653906675575.62011718750000.png",
+      "subset_crdld": "test/4",
+      "crop": "sugar_beet",
+      "cenario_dificuldade": "Baixa (Referência) — Iluminação difusa e linhas regulares",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": false,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            672.6905,
+            708.6784
+          ],
+          "end_point": [
+            588.9927,
+            1.6643
+          ],
+          "points": [
+            [
+              672.6905,
+              708.6784
+            ],
+            [
+              648.1584,
+              101.2234
+            ],
+            [
+              612.0817,
+              29.0792
+            ],
+            [
+              588.9927,
+              1.6643
+            ]
+          ],
+          "points_clipped": [
+            [
+              672.6905,
+              708.6784
+            ],
+            [
+              648.1584,
+              101.2234
+            ],
+            [
+              612.0817,
+              29.0792
+            ],
+            [
+              588.9927,
+              1.6643
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            37.7413,
+            705.7926
+          ],
+          "end_point": [
+            558.6883,
+            5.993
+          ],
+          "points": [
+            [
+              37.7413,
+              705.7926
+            ],
+            [
+              539.9284,
+              95.4519
+            ],
+            [
+              563.0175,
+              37.7365
+            ],
+            [
+              558.6883,
+              5.993
+            ]
+          ],
+          "points_clipped": [
+            [
+              37.7413,
+              705.7926
+            ],
+            [
+              539.9284,
+              95.4519
+            ],
+            [
+              563.0175,
+              37.7365
+            ],
+            [
+              558.6883,
+              5.993
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 3,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            31.969,
+            283.0271
+          ],
+          "end_point": [
+            535.5992,
+            3.1072
+          ],
+          "points": [
+            [
+              31.969,
+              283.0271
+            ],
+            [
+              425.9262,
+              91.1232
+            ],
+            [
+              537.0423,
+              18.979
+            ],
+            [
+              535.5992,
+              3.1072
+            ]
+          ],
+          "points_clipped": [
+            [
+              31.969,
+              283.0271
+            ],
+            [
+              425.9262,
+              91.1232
+            ],
+            [
+              537.0423,
+              18.979
+            ],
+            [
+              535.5992,
+              3.1072
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 4,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            1248.4741,
+            632.2054
+          ],
+          "end_point": [
+            609.1956,
+            1.6643
+          ],
+          "points": [
+            [
+              1248.4741,
+              632.2054
+            ],
+            [
+              757.8315,
+              112.7665
+            ],
+            [
+              688.5643,
+              53.6082
+            ],
+            [
+              609.1956,
+              1.6643
+            ]
+          ],
+          "points_clipped": [
+            [
+              1248.4741,
+              632.2054
+            ],
+            [
+              757.8315,
+              112.7665
+            ],
+            [
+              688.5643,
+              53.6082
+            ],
+            [
+              609.1956,
+              1.6643
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 5,
+          "shape_type": "linestrip",
+          "num_points": 3,
+          "start_point": [
+            1270.1201,
+            347.9569
+          ],
+          "end_point": [
+            630.8416,
+            1.6643
+          ],
+          "points": [
+            [
+              1270.1201,
+              347.9569
+            ],
+            [
+              778.0344,
+              65.1513
+            ],
+            [
+              630.8416,
+              1.6643
+            ]
+          ],
+          "points_clipped": [
+            [
+              1270.1201,
+              347.9569
+            ],
+            [
+              778.0344,
+              65.1513
+            ],
+            [
+              630.8416,
+              1.6643
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 5,
+      "arquivo": "Imagem_5.png",
+      "original_filename": "_Color_1653906921643.88745117187500.png",
+      "subset_crdld": "test/6",
+      "crop": "sugar_beet",
+      "cenario_dificuldade": "Média — Trilha de pneu (tyre tracks / tramline)",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": false,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "linestrip",
+          "num_points": 3,
+          "start_point": [
+            613.5248,
+            710.1212
+          ],
+          "end_point": [
+            658.2599,
+            24.7505
+          ],
+          "points": [
+            [
+              613.5248,
+              710.1212
+            ],
+            [
+              648.1584,
+              56.494
+            ],
+            [
+              658.2599,
+              24.7505
+            ]
+          ],
+          "points_clipped": [
+            [
+              613.5248,
+              710.1212
+            ],
+            [
+              648.1584,
+              56.494
+            ],
+            [
+              658.2599,
+              24.7505
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "linestrip",
+          "num_points": 3,
+          "start_point": [
+            18.9814,
+            704.3497
+          ],
+          "end_point": [
+            643.8292,
+            18.979
+          ],
+          "points": [
+            [
+              18.9814,
+              704.3497
+            ],
+            [
+              584.6635,
+              79.5802
+            ],
+            [
+              643.8292,
+              18.979
+            ]
+          ],
+          "points_clipped": [
+            [
+              18.9814,
+              704.3497
+            ],
+            [
+              584.6635,
+              79.5802
+            ],
+            [
+              643.8292,
+              18.979
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 3,
+          "shape_type": "linestrip",
+          "num_points": 3,
+          "start_point": [
+            1255.6894,
+            303.2275
+          ],
+          "end_point": [
+            678.4628,
+            16.0932
+          ],
+          "points": [
+            [
+              1255.6894,
+              303.2275
+            ],
+            [
+              698.6657,
+              40.6222
+            ],
+            [
+              678.4628,
+              16.0932
+            ]
+          ],
+          "points_clipped": [
+            [
+              1255.6894,
+              303.2275
+            ],
+            [
+              698.6657,
+              40.6222
+            ],
+            [
+              678.4628,
+              16.0932
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 4,
+          "shape_type": "linestrip",
+          "num_points": 3,
+          "start_point": [
+            1260.0186,
+            190.6824
+          ],
+          "end_point": [
+            690.0073,
+            21.8647
+          ],
+          "points": [
+            [
+              1260.0186,
+              190.6824
+            ],
+            [
+              785.2497,
+              56.494
+            ],
+            [
+              690.0073,
+              21.8647
+            ]
+          ],
+          "points_clipped": [
+            [
+              1260.0186,
+              190.6824
+            ],
+            [
+              785.2497,
+              56.494
+            ],
+            [
+              690.0073,
+              21.8647
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 5,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            14.6522,
+            359.5
+          ],
+          "end_point": [
+            632.2847,
+            23.3076
+          ],
+          "points": [
+            [
+              14.6522,
+              359.5
+            ],
+            [
+              490.8641,
+              98.3377
+            ],
+            [
+              600.5372,
+              42.0651
+            ],
+            [
+              632.2847,
+              23.3076
+            ]
+          ],
+          "points_clipped": [
+            [
+              14.6522,
+              359.5
+            ],
+            [
+              490.8641,
+              98.3377
+            ],
+            [
+              600.5372,
+              42.0651
+            ],
+            [
+              632.2847,
+              23.3076
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 6,
+      "arquivo": "Imagem_6.png",
+      "original_filename": "_Color_1653907745302.73754882812500.png",
+      "subset_crdld": "test/2",
+      "crop": "sugar_beet",
+      "cenario_dificuldade": "Alta — Plantas pequenas, falhas e curvatura/declive",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": false,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            698.6657,
+            704.3497
+          ],
+          "end_point": [
+            548.5868,
+            53.6082
+          ],
+          "points": [
+            [
+              698.6657,
+              704.3497
+            ],
+            [
+              596.208,
+              98.3377
+            ],
+            [
+              580.3343,
+              65.1513
+            ],
+            [
+              548.5868,
+              53.6082
+            ]
+          ],
+          "points_clipped": [
+            [
+              698.6657,
+              704.3497
+            ],
+            [
+              596.208,
+              98.3377
+            ],
+            [
+              580.3343,
+              65.1513
+            ],
+            [
+              548.5868,
+              53.6082
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            130.0975,
+            702.9068
+          ],
+          "end_point": [
+            526.9408,
+            52.1653
+          ],
+          "points": [
+            [
+              130.0975,
+              702.9068
+            ],
+            [
+              535.5992,
+              99.7806
+            ],
+            [
+              550.0299,
+              73.8086
+            ],
+            [
+              526.9408,
+              52.1653
+            ]
+          ],
+          "points_clipped": [
+            [
+              130.0975,
+              702.9068
+            ],
+            [
+              535.5992,
+              99.7806
+            ],
+            [
+              550.0299,
+              73.8086
+            ],
+            [
+              526.9408,
+              52.1653
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 3,
+          "shape_type": "linestrip",
+          "num_points": 3,
+          "start_point": [
+            1245.5879,
+            704.3497
+          ],
+          "end_point": [
+            590.4357,
+            55.0511
+          ],
+          "points": [
+            [
+              1245.5879,
+              704.3497
+            ],
+            [
+              661.146,
+              102.6663
+            ],
+            [
+              590.4357,
+              55.0511
+            ]
+          ],
+          "points_clipped": [
+            [
+              1245.5879,
+              704.3497
+            ],
+            [
+              661.146,
+              102.6663
+            ],
+            [
+              590.4357,
+              55.0511
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 4,
+          "shape_type": "linestrip",
+          "num_points": 3,
+          "start_point": [
+            1261.4617,
+            358.0571
+          ],
+          "end_point": [
+            610.6387,
+            56.494
+          ],
+          "points": [
+            [
+              1261.4617,
+              358.0571
+            ],
+            [
+              718.8687,
+              102.6663
+            ],
+            [
+              610.6387,
+              56.494
+            ]
+          ],
+          "points_clipped": [
+            [
+              1261.4617,
+              358.0571
+            ],
+            [
+              718.8687,
+              102.6663
+            ],
+            [
+              610.6387,
+              56.494
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 5,
+          "shape_type": "linestrip",
+          "num_points": 4,
+          "start_point": [
+            20.4245,
+            401.3437
+          ],
+          "end_point": [
+            511.0671,
+            59.3798
+          ],
+          "points": [
+            [
+              20.4245,
+              401.3437
+            ],
+            [
+              464.889,
+              125.7525
+            ],
+            [
+              522.6116,
+              78.1373
+            ],
+            [
+              511.0671,
+              59.3798
+            ]
+          ],
+          "points_clipped": [
+            [
+              20.4245,
+              401.3437
+            ],
+            [
+              464.889,
+              125.7525
+            ],
+            [
+              522.6116,
+              78.1373
+            ],
+            [
+              511.0671,
+              59.3798
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 7,
+      "arquivo": "Imagem_7.png",
+      "original_filename": "_Color_1655455767763.68896484375000.png",
+      "subset_crdld": "test/6",
+      "crop": "maize",
+      "cenario_dificuldade": "Baixa (Referência) — Milho jovem alinhado",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": false,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            653.2082,
+            708.3571
+          ],
+          "end_point": [
+            637.7865,
+            0.3571
+          ],
+          "points": [
+            [
+              653.2082,
+              708.3571
+            ],
+            [
+              637.7865,
+              0.3571
+            ]
+          ],
+          "points_clipped": [
+            [
+              653.2082,
+              708.3571
+            ],
+            [
+              637.7865,
+              0.3571
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            5.4973,
+            471.7857
+          ],
+          "end_point": [
+            600.089,
+            2.0714
+          ],
+          "points": [
+            [
+              5.4973,
+              471.7857
+            ],
+            [
+              600.089,
+              2.0714
+            ]
+          ],
+          "points_clipped": [
+            [
+              5.4973,
+              471.7857
+            ],
+            [
+              600.089,
+              2.0714
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 3,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1273.5027,
+            471.7857
+          ],
+          "end_point": [
+            665.2028,
+            0.3571
+          ],
+          "points": [
+            [
+              1273.5027,
+              471.7857
+            ],
+            [
+              665.2028,
+              0.3571
+            ]
+          ],
+          "points_clipped": [
+            [
+              1273.5027,
+              471.7857
+            ],
+            [
+              665.2028,
+              0.3571
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 4,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1266.6486,
+            242.0714
+          ],
+          "end_point": [
+            708.0408,
+            3.7857
+          ],
+          "points": [
+            [
+              1266.6486,
+              242.0714
+            ],
+            [
+              708.0408,
+              3.7857
+            ]
+          ],
+          "points_clipped": [
+            [
+              1266.6486,
+              242.0714
+            ],
+            [
+              708.0408,
+              3.7857
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 5,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            12.3514,
+            242.0714
+          ],
+          "end_point": [
+            538.4023,
+            7.2143
+          ],
+          "points": [
+            [
+              12.3514,
+              242.0714
+            ],
+            [
+              538.4023,
+              7.2143
+            ]
+          ],
+          "points_clipped": [
+            [
+              12.3514,
+              242.0714
+            ],
+            [
+              538.4023,
+              7.2143
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 8,
+      "arquivo": "Imagem_8.png",
+      "original_filename": "_Color_1655455777775.54345703125000.png",
+      "subset_crdld": "test/7",
+      "crop": "maize",
+      "cenario_dificuldade": "Média — Erva daninha grande isolada na entrelinha",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": true,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            579.5268,
+            708.3571
+          ],
+          "end_point": [
+            586.3809,
+            3.7857
+          ],
+          "points": [
+            [
+              579.5268,
+              708.3571
+            ],
+            [
+              586.3809,
+              3.7857
+            ]
+          ],
+          "points_clipped": [
+            [
+              579.5268,
+              708.3571
+            ],
+            [
+              586.3809,
+              3.7857
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            8.9244,
+            363.7857
+          ],
+          "end_point": [
+            538.4023,
+            0.3571
+          ],
+          "points": [
+            [
+              8.9244,
+              363.7857
+            ],
+            [
+              538.4023,
+              0.3571
+            ]
+          ],
+          "points_clipped": [
+            [
+              8.9244,
+              363.7857
+            ],
+            [
+              538.4023,
+              0.3571
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 3,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1275.2162,
+            504.3571
+          ],
+          "end_point": [
+            632.6459,
+            7.2143
+          ],
+          "points": [
+            [
+              1275.2162,
+              504.3571
+            ],
+            [
+              632.6459,
+              7.2143
+            ]
+          ],
+          "points_clipped": [
+            [
+              1275.2162,
+              504.3571
+            ],
+            [
+              632.6459,
+              7.2143
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 4,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1268.3621,
+            252.3571
+          ],
+          "end_point": [
+            668.6299,
+            -0.5
+          ],
+          "points": [
+            [
+              1268.3621,
+              252.3571
+            ],
+            [
+              668.6299,
+              -0.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              1268.3621,
+              252.3571
+            ],
+            [
+              668.6299,
+              0.0
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 5,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            12.3514,
+            163.2143
+          ],
+          "end_point": [
+            486.9967,
+            0.3571
+          ],
+          "points": [
+            [
+              12.3514,
+              163.2143
+            ],
+            [
+              486.9967,
+              0.3571
+            ]
+          ],
+          "points_clipped": [
+            [
+              12.3514,
+              163.2143
+            ],
+            [
+              486.9967,
+              0.3571
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 9,
+      "arquivo": "Imagem_9.png",
+      "original_filename": "_Color_1655455817867.15698242187500.png",
+      "subset_crdld": "test/5",
+      "crop": "maize",
+      "cenario_dificuldade": "Baixa–Média — Milho desenvolvido com daninhas esparsas",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": true,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            721.749,
+            696.3571
+          ],
+          "end_point": [
+            630.9324,
+            -0.5
+          ],
+          "points": [
+            [
+              721.749,
+              696.3571
+            ],
+            [
+              630.9324,
+              -0.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              721.749,
+              696.3571
+            ],
+            [
+              630.9324,
+              0.0
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            24.3461,
+            507.7857
+          ],
+          "end_point": [
+            572.6727,
+            5.5
+          ],
+          "points": [
+            [
+              24.3461,
+              507.7857
+            ],
+            [
+              572.6727,
+              5.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              24.3461,
+              507.7857
+            ],
+            [
+              572.6727,
+              5.5
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 3,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1264.9351,
+            478.6429
+          ],
+          "end_point": [
+            668.6299,
+            -0.5
+          ],
+          "points": [
+            [
+              1264.9351,
+              478.6429
+            ],
+            [
+              668.6299,
+              -0.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              1264.9351,
+              478.6429
+            ],
+            [
+              668.6299,
+              0.0
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 4,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            -4.7838,
+            255.7857
+          ],
+          "end_point": [
+            497.2778,
+            -0.5
+          ],
+          "points": [
+            [
+              -4.7838,
+              255.7857
+            ],
+            [
+              497.2778,
+              -0.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              0.0,
+              255.7857
+            ],
+            [
+              497.2778,
+              0.0
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 5,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1271.7892,
+            247.2143
+          ],
+          "end_point": [
+            788.5763,
+            14.0714
+          ],
+          "points": [
+            [
+              1271.7892,
+              247.2143
+            ],
+            [
+              788.5763,
+              14.0714
+            ]
+          ],
+          "points_clipped": [
+            [
+              1271.7892,
+              247.2143
+            ],
+            [
+              788.5763,
+              14.0714
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 10,
+      "arquivo": "Imagem_10.png",
+      "original_filename": "_Color_1655455825558.54687500000000.png",
+      "subset_crdld": "test/5",
+      "crop": "maize",
+      "cenario_dificuldade": "Baixa (Referência) — Milho desenvolvido e limpo",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": false,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            666.9163,
+            711.7857
+          ],
+          "end_point": [
+            636.073,
+            8.9286
+          ],
+          "points": [
+            [
+              666.9163,
+              711.7857
+            ],
+            [
+              636.073,
+              8.9286
+            ]
+          ],
+          "points_clipped": [
+            [
+              666.9163,
+              711.7857
+            ],
+            [
+              636.073,
+              8.9286
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 2,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1264.9351,
+            488.9286
+          ],
+          "end_point": [
+            690.9056,
+            3.7857
+          ],
+          "points": [
+            [
+              1264.9351,
+              488.9286
+            ],
+            [
+              690.9056,
+              3.7857
+            ]
+          ],
+          "points_clipped": [
+            [
+              1264.9351,
+              488.9286
+            ],
+            [
+              690.9056,
+              3.7857
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 3,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            3.7838,
+            454.6429
+          ],
+          "end_point": [
+            557.251,
+            10.6429
+          ],
+          "points": [
+            [
+              3.7838,
+              454.6429
+            ],
+            [
+              557.251,
+              10.6429
+            ]
+          ],
+          "points_clipped": [
+            [
+              3.7838,
+              454.6429
+            ],
+            [
+              557.251,
+              10.6429
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 4,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1261.508,
+            236.9286
+          ],
+          "end_point": [
+            793.7169,
+            5.5
+          ],
+          "points": [
+            [
+              1261.508,
+              236.9286
+            ],
+            [
+              793.7169,
+              5.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              1261.508,
+              236.9286
+            ],
+            [
+              793.7169,
+              5.5
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 5,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            24.3461,
+            195.7857
+          ],
+          "end_point": [
+            480.1426,
+            3.7857
+          ],
+          "points": [
+            [
+              24.3461,
+              195.7857
+            ],
+            [
+              480.1426,
+              3.7857
+            ]
+          ],
+          "points_clipped": [
+            [
+              24.3461,
+              195.7857
+            ],
+            [
+              480.1426,
+              3.7857
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 11,
+      "arquivo": "Imagem_11.png",
+      "original_filename": "_Color_1655455837906.25610351562500.png",
+      "subset_crdld": "test/7",
+      "crop": "maize",
+      "cenario_dificuldade": "Alta — Infestação moderada de ervas daninhas",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": true,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            632.6459,
+            704.9286
+          ],
+          "end_point": [
+            579.5268,
+            5.5
+          ],
+          "points": [
+            [
+              632.6459,
+              704.9286
+            ],
+            [
+              579.5268,
+              5.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              632.6459,
+              704.9286
+            ],
+            [
+              579.5268,
+              5.5
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 2,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1258.081,
+            413.5
+          ],
+          "end_point": [
+            651.4946,
+            2.0714
+          ],
+          "points": [
+            [
+              1258.081,
+              413.5
+            ],
+            [
+              651.4946,
+              2.0714
+            ]
+          ],
+          "points_clipped": [
+            [
+              1258.081,
+              413.5
+            ],
+            [
+              651.4946,
+              2.0714
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 3,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            3.7838,
+            384.3571
+          ],
+          "end_point": [
+            476.7155,
+            0.3571
+          ],
+          "points": [
+            [
+              3.7838,
+              384.3571
+            ],
+            [
+              476.7155,
+              0.3571
+            ]
+          ],
+          "points_clipped": [
+            [
+              3.7838,
+              384.3571
+            ],
+            [
+              476.7155,
+              0.3571
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 4,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1280.3568,
+            212.9286
+          ],
+          "end_point": [
+            780.0087,
+            0.3571
+          ],
+          "points": [
+            [
+              1280.3568,
+              212.9286
+            ],
+            [
+              780.0087,
+              0.3571
+            ]
+          ],
+          "points_clipped": [
+            [
+              1279.0,
+              212.9286
+            ],
+            [
+              780.0087,
+              0.3571
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 5,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            32.9137,
+            152.9286
+          ],
+          "end_point": [
+            346.488,
+            2.0714
+          ],
+          "points": [
+            [
+              32.9137,
+              152.9286
+            ],
+            [
+              346.488,
+              2.0714
+            ]
+          ],
+          "points_clipped": [
+            [
+              32.9137,
+              152.9286
+            ],
+            [
+              346.488,
+              2.0714
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 12,
+      "arquivo": "Imagem_12.png",
+      "original_filename": "_Color_1655455860962.48706054687500.png",
+      "subset_crdld": "test/7",
+      "crop": "maize",
+      "cenario_dificuldade": "Muito Alta (Extremo) — Infestação densa de daninhas (dense weed)",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": true,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            677.1975,
+            711.7857
+          ],
+          "end_point": [
+            761.16,
+            2.0714
+          ],
+          "points": [
+            [
+              677.1975,
+              711.7857
+            ],
+            [
+              761.16,
+              2.0714
+            ]
+          ],
+          "points_clipped": [
+            [
+              677.1975,
+              711.7857
+            ],
+            [
+              761.16,
+              2.0714
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            19.2055,
+            526.6429
+          ],
+          "end_point": [
+            701.1867,
+            -0.5
+          ],
+          "points": [
+            [
+              19.2055,
+              526.6429
+            ],
+            [
+              701.1867,
+              -0.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              19.2055,
+              526.6429
+            ],
+            [
+              701.1867,
+              0.0
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 3,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1275.2162,
+            365.5
+          ],
+          "end_point": [
+            826.2738,
+            2.0714
+          ],
+          "points": [
+            [
+              1275.2162,
+              365.5
+            ],
+            [
+              826.2738,
+              2.0714
+            ]
+          ],
+          "points_clipped": [
+            [
+              1275.2162,
+              365.5
+            ],
+            [
+              826.2738,
+              2.0714
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 4,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1275.2162,
+            156.3571
+          ],
+          "end_point": [
+            934.2256,
+            -0.5
+          ],
+          "points": [
+            [
+              1275.2162,
+              156.3571
+            ],
+            [
+              934.2256,
+              -0.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              1275.2162,
+              156.3571
+            ],
+            [
+              934.2256,
+              0.0
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 5,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            12.3514,
+            267.7857
+          ],
+          "end_point": [
+            608.6566,
+            2.0714
+          ],
+          "points": [
+            [
+              12.3514,
+              267.7857
+            ],
+            [
+              608.6566,
+              2.0714
+            ]
+          ],
+          "points_clipped": [
+            [
+              12.3514,
+              267.7857
+            ],
+            [
+              608.6566,
+              2.0714
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 13,
+      "arquivo": "Imagem_13.png",
+      "original_filename": "s301d_Color_1624386259202.78393554687500.png",
+      "subset_crdld": "test/3",
+      "crop": "sugar_beet",
+      "cenario_dificuldade": "Alta — Sol forte, sombras projetadas e reflexo especular",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": false,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            718.8687,
+            695.6924
+          ],
+          "end_point": [
+            700.1088,
+            18.979
+          ],
+          "points": [
+            [
+              718.8687,
+              695.6924
+            ],
+            [
+              700.1088,
+              18.979
+            ]
+          ],
+          "points_clipped": [
+            [
+              718.8687,
+              695.6924
+            ],
+            [
+              700.1088,
+              18.979
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            92.5778,
+            669.7204
+          ],
+          "end_point": [
+            629.3985,
+            17.5361
+          ],
+          "points": [
+            [
+              92.5778,
+              669.7204
+            ],
+            [
+              629.3985,
+              17.5361
+            ]
+          ],
+          "points_clipped": [
+            [
+              92.5778,
+              669.7204
+            ],
+            [
+              629.3985,
+              17.5361
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 3,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            52.1719,
+            372.486
+          ],
+          "end_point": [
+            542.8145,
+            13.2074
+          ],
+          "points": [
+            [
+              52.1719,
+              372.486
+            ],
+            [
+              542.8145,
+              13.2074
+            ]
+          ],
+          "points_clipped": [
+            [
+              52.1719,
+              372.486
+            ],
+            [
+              542.8145,
+              13.2074
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 4,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1248.4741,
+            539.8607
+          ],
+          "end_point": [
+            754.9453,
+            13.2074
+          ],
+          "points": [
+            [
+              1248.4741,
+              539.8607
+            ],
+            [
+              754.9453,
+              13.2074
+            ]
+          ],
+          "points_clipped": [
+            [
+              1248.4741,
+              539.8607
+            ],
+            [
+              754.9453,
+              13.2074
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 5,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1251.3602,
+            213.7685
+          ],
+          "end_point": [
+            844.4154,
+            8.8788
+          ],
+          "points": [
+            [
+              1251.3602,
+              213.7685
+            ],
+            [
+              844.4154,
+              8.8788
+            ]
+          ],
+          "points_clipped": [
+            [
+              1251.3602,
+              213.7685
+            ],
+            [
+              844.4154,
+              8.8788
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "image_id": 14,
+      "arquivo": "Imagem_14.png",
+      "original_filename": "s304d_Color_1624388002353.12060546875000.png",
+      "subset_crdld": "test/10",
+      "crop": "sugar_beet",
+      "cenario_dificuldade": "Muito Alta — Sombra frontal (front shadow) + falhas severas",
+      "width": 1280,
+      "height": 720,
+      "num_rows": 5,
+      "has_out_of_bounds_points": true,
+      "rows": [
+        {
+          "label": "center_row",
+          "group_id": 1,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            671.2475,
+            714.4499
+          ],
+          "end_point": [
+            698.6657,
+            7.4359
+          ],
+          "points": [
+            [
+              671.2475,
+              714.4499
+            ],
+            [
+              698.6657,
+              7.4359
+            ]
+          ],
+          "points_clipped": [
+            [
+              671.2475,
+              714.4499
+            ],
+            [
+              698.6657,
+              7.4359
+            ]
+          ]
+        },
+        {
+          "label": "left_row_1",
+          "group_id": 2,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            16.0953,
+            632.2054
+          ],
+          "end_point": [
+            564.4605,
+            11.7645
+          ],
+          "points": [
+            [
+              16.0953,
+              632.2054
+            ],
+            [
+              564.4605,
+              11.7645
+            ]
+          ],
+          "points_clipped": [
+            [
+              16.0953,
+              632.2054
+            ],
+            [
+              564.4605,
+              11.7645
+            ]
+          ]
+        },
+        {
+          "label": "right_row_1",
+          "group_id": 3,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1265.7909,
+            500.9028
+          ],
+          "end_point": [
+            821.3264,
+            -0.5
+          ],
+          "points": [
+            [
+              1265.7909,
+              500.9028
+            ],
+            [
+              821.3264,
+              -0.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              1265.7909,
+              500.9028
+            ],
+            [
+              821.3264,
+              0.0
+            ]
+          ]
+        },
+        {
+          "label": "left_row_2",
+          "group_id": 4,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            13.2091,
+            248.3978
+          ],
+          "end_point": [
+            469.2182,
+            -0.5
+          ],
+          "points": [
+            [
+              13.2091,
+              248.3978
+            ],
+            [
+              469.2182,
+              -0.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              13.2091,
+              248.3978
+            ],
+            [
+              469.2182,
+              0.0
+            ]
+          ]
+        },
+        {
+          "label": "right_row_2",
+          "group_id": 5,
+          "shape_type": "line",
+          "num_points": 2,
+          "start_point": [
+            1274.4493,
+            193.5681
+          ],
+          "end_point": [
+            951.2024,
+            -0.5
+          ],
+          "points": [
+            [
+              1274.4493,
+              193.5681
+            ],
+            [
+              951.2024,
+              -0.5
+            ]
+          ],
+          "points_clipped": [
+            [
+              1274.4493,
+              193.5681
+            ],
+            [
+              951.2024,
+              0.0
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

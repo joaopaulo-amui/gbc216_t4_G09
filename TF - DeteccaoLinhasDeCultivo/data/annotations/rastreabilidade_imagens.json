@@ -1,0 +1,156 @@
+{
+  "dataset": "CRDLD v3.0 (CropRow Detection Lincoln Dataset)",
+  "total_images": 15,
+  "records": [
+    {
+      "ID": 0,
+      "arquivo": "Imagem_0.png",
+      "arquivo_original": "_Color_1653656138974.90551757812500.png",
+      "subconjunto_crdld": "test/3",
+      "cultura": "Milho",
+      "cenario_dificuldade": "Média — Estágio inicial, palhada densa e baixa luz",
+      "principal_caracteristica": "Mudas finas com baixa área verde sobre palhada seca escura",
+      "observacoes": "Iluminação nublada/baixa; presença de casas e árvores no horizonte exige recorte de ROI no topo."
+    },
+    {
+      "ID": 1,
+      "arquivo": "Imagem_1.png",
+      "arquivo_original": "_Color_1653656977673.64257812500000.png",
+      "subconjunto_crdld": "test/1",
+      "cultura": "Milho",
+      "cenario_dificuldade": "Alta — Plantas muito pequenas e alta textura de fundo",
+      "principal_caracteristica": "Sinal verde extremamente esparso camuflado na palhada",
+      "observacoes": "Pedras claras e palha densa geram ruído de fundo; operações morfológicas agressivas podem apagar as mudas."
+    },
+    {
+      "ID": 2,
+      "arquivo": "Imagem_2.png",
+      "arquivo_original": "_Color_1653906148117.01440429687500.png",
+      "subconjunto_crdld": "test/1",
+      "cultura": "Beterraba",
+      "cenario_dificuldade": "Baixa (Referência) — Linhas bem definidas sob sol moderado",
+      "principal_caracteristica": "Bom contraste vegetação/solo com sombras leves sob as folhas",
+      "observacoes": "Solo muito pedregoso, leve brilho especular nas folhas, poucas daninhas (canto inferior direito) e horizonte com céu/árvores."
+    },
+    {
+      "ID": 3,
+      "arquivo": "Imagem_3.png",
+      "arquivo_original": "_Color_1653906472564.36694335937500.png",
+      "subconjunto_crdld": "test/5",
+      "cultura": "Beterraba",
+      "cenario_dificuldade": "Média — Falhas na linha (discontinuities)",
+      "principal_caracteristica": "Lacuna extensa sem plantas na fileira esquerda em primeiro plano",
+      "observacoes": "Testa a robustez do ajuste geométrico de retas (ex.: Hough/RANSAC) frente a falhas; luz difusa e leve inclinação do terreno."
+    },
+    {
+      "ID": 4,
+      "arquivo": "Imagem_4.png",
+      "arquivo_original": "_Color_1653906675575.62011718750000.png",
+      "subconjunto_crdld": "test/4",
+      "cultura": "Beterraba",
+      "cenario_dificuldade": "Baixa (Referência) — Iluminação difusa e linhas regulares",
+      "principal_caracteristica": "Separação limpa entre fileiras sem sombras fortes",
+      "observacoes": "Câmera apontada para o solo (quase sem horizonte), solo pedregoso, pequenas falhas pontuais e uma daninha isolada na base."
+    },
+    {
+      "ID": 5,
+      "arquivo": "Imagem_5.png",
+      "arquivo_original": "_Color_1653906921643.88745117187500.png",
+      "subconjunto_crdld": "test/6",
+      "cultura": "Beterraba",
+      "cenario_dificuldade": "Média — Trilha de pneu (tyre tracks / tramline)",
+      "principal_caracteristica": "Faixa larga de solo compactado sem vegetação ao lado da linha central",
+      "observacoes": "Gera assimetria no espaçamento entre fileiras; testa algoritmos que assumem periodicidade uniforme entre linhas."
+    },
+    {
+      "ID": 6,
+      "arquivo": "Imagem_6.png",
+      "arquivo_original": "_Color_1653907745302.73754882812500.png",
+      "subconjunto_crdld": "test/2",
+      "cultura": "Beterraba",
+      "cenario_dificuldade": "Alta — Plantas pequenas, falhas e curvatura/declive",
+      "principal_caracteristica": "Baixa densidade foliar no primeiro plano com leve curva nas linhas",
+      "observacoes": "Solo irregular/pedregoso e cerca viva verde no topo da imagem, que pode causar falsos positivos na segmentação de vegetação."
+    },
+    {
+      "ID": 7,
+      "arquivo": "Imagem_7.png",
+      "arquivo_original": "_Color_1655455767763.68896484375000.png",
+      "subconjunto_crdld": "test/6",
+      "cultura": "Milho",
+      "cenario_dificuldade": "Baixa (Referência) — Milho jovem alinhado",
+      "principal_caracteristica": "Fileiras retas, contínuas e bem espaçadas sobre palhada",
+      "observacoes": "Iluminação difusa homogênea e pouco ruído de invasoras; bom caso base para calibrar segmentação de verde (ex.: ExG) em milho."
+    },
+    {
+      "ID": 8,
+      "arquivo": "Imagem_8.png",
+      "arquivo_original": "_Color_1655455777775.54345703125000.png",
+      "subconjunto_crdld": "test/7",
+      "cultura": "Milho",
+      "cenario_dificuldade": "Média — Erva daninha grande isolada na entrelinha",
+      "principal_caracteristica": "Touceira verde volumosa fora da linha ao lado da fileira central",
+      "observacoes": "Forte falso positivo localizado no primeiro plano, capaz de distorcer projeções verticais ou centróides sem filtragem espacial."
+    },
+    {
+      "ID": 9,
+      "arquivo": "Imagem_9.png",
+      "arquivo_original": "_Color_1655455817867.15698242187500.png",
+      "subconjunto_crdld": "test/5",
+      "cultura": "Milho",
+      "cenario_dificuldade": "Baixa–Média — Milho desenvolvido com daninhas esparsas",
+      "principal_caracteristica": "Folhas maiores projetando-se lateralmente e invasoras dispersas",
+      "observacoes": "Maior cobertura verde facilita a segmentação, mas aumenta a largura aparente das linhas; enquadramento sem horizonte."
+    },
+    {
+      "ID": 10,
+      "arquivo": "Imagem_10.png",
+      "arquivo_original": "_Color_1655455825558.54687500000000.png",
+      "subconjunto_crdld": "test/5",
+      "cultura": "Milho",
+      "cenario_dificuldade": "Baixa (Referência) — Milho desenvolvido e limpo",
+      "principal_caracteristica": "Linhas densas, contínuas e bem demarcadas sob luz uniforme",
+      "observacoes": "Mínima interferência de ervas daninhas e ótimo contraste cor/palhada; excelente referência de melhor caso para milho."
+    },
+    {
+      "ID": 11,
+      "arquivo": "Imagem_11.png",
+      "arquivo_original": "_Color_1655455837906.25610351562500.png",
+      "subconjunto_crdld": "test/7",
+      "cultura": "Milho",
+      "cenario_dificuldade": "Alta — Infestação moderada de ervas daninhas",
+      "principal_caracteristica": "Múltiplas plantas daninhas médias preenchendo a entrelinha direita",
+      "observacoes": "A proximidade entre invasoras e cultura tende a fundir linha e entrelinha na máscara binária, exigindo boa filtragem geométrica."
+    },
+    {
+      "ID": 12,
+      "arquivo": "Imagem_12.png",
+      "arquivo_original": "_Color_1655455860962.48706054687500.png",
+      "subconjunto_crdld": "test/7",
+      "cultura": "Milho",
+      "cenario_dificuldade": "Muito Alta (Extremo) — Infestação densa de daninhas (dense weed)",
+      "principal_caracteristica": "Tapete quase contínuo de ervas daninhas verdes cobrindo o solo",
+      "observacoes": "Caso crítico para PDI clássico baseado apenas em cor (ExG/HSV), pois as invasoras têm tonalidade semelhante à cultura."
+    },
+    {
+      "ID": 13,
+      "arquivo": "Imagem_13.png",
+      "arquivo_original": "s301d_Color_1624386259202.78393554687500.png",
+      "subconjunto_crdld": "test/3",
+      "cultura": "Beterraba",
+      "cenario_dificuldade": "Alta — Sol forte, sombras projetadas e reflexo especular",
+      "principal_caracteristica": "Alto contraste com folhas saturadas (brilho branco) e sombras densas",
+      "observacoes": "Reflexos especulares reduzem a componente verde das folhas e sombras escurecem o solo/folhagem; exige normalização cromática."
+    },
+    {
+      "ID": 14,
+      "arquivo": "Imagem_14.png",
+      "arquivo_original": "s304d_Color_1624388002353.12060546875000.png",
+      "subconjunto_crdld": "test/10",
+      "cultura": "Beterraba",
+      "cenario_dificuldade": "Muito Alta — Sombra frontal (front shadow) + falhas severas",
+      "principal_caracteristica": "Sombra do robô/operador cobrindo metade da cena + grandes falhas",
+      "observacoes": "Forte variação abrupta de luminosidade (sol estourado vs. sombra escura azulada) combinada com plantas pequenas e espaçadas."
+    }
+  ]
+}
