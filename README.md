@@ -6,11 +6,11 @@
 
 
 
-\---
+---
 
 
 
-\# Detecção de Linhas de Cultivo — Processamento Digital de Imagens
+# Detecção de Linhas de Cultivo — Processamento Digital de Imagens
 
 
 
@@ -18,11 +18,11 @@ Trabalho Final da disciplina de \*\*Processamento Digital de Imagens (PDI)\*\* f
 
 
 
-\---
+---
 
 
 
-\## Estrutura de Pastas do Projeto
+## Estrutura de Pastas do Projeto
 
 
 
@@ -82,11 +82,11 @@ PDI-TF-DeteccaoLinhasDeCultivo/
 
 
 
-\---
+---
 
 
 
-\## Rastreabilidade das Imagens e Anotações (Etapa 2)
+## Rastreabilidade das Imagens e Anotações (Etapa 2)
 
 
 
@@ -94,9 +94,9 @@ A tabela completa está em \[`data/rastreabilidade\_imagens.md`](data/rastreabil
 
 
 
-\- \*\*Subconjunto de avaliação:\*\* 15 imagens RGB (`.png`, \*\*1280 × 720 px\*\*), sendo \*\*8 de milho\*\* (`maize`) e \*\*7 de beterraba-açucareira\*\* (`sugar\_beet`), com \*\*5 linhas anotadas\*\* por imagem.
+- \*\*Subconjunto de avaliação:\*\* 15 imagens RGB (`.png`, \*\*1280 × 720 px\*\*), sendo \*\*8 de milho\*\* (`maize`) e \*\*7 de beterraba-açucareira\*\* (`sugar\_beet`), com \*\*5 linhas anotadas\*\* por imagem.
 
-\- \*\*Ground truth para o Integrante 3:\*\* exportado em \[`data/annotations/ground\_truth\_linhas.json`](data/annotations/ground\_truth\_linhas.json) e documentado em \[`data/annotations/README.md`](data/annotations/README.md) (coordenadas `0-based` `\[x, y]`, direção base -> horizonte, versão original `points` e recortada `points\_clipped`).
+- \*\*Ground truth para o Integrante 3:\*\* exportado em \[`data/annotations/ground\_truth\_linhas.json`](data/annotations/ground\_truth\_linhas.json) e documentado em \[`data/annotations/README.md`](data/annotations/README.md) (coordenadas `0-based` `\[x, y]`, direção base -> horizonte, versão original `points` e recortada `points\_clipped`).
 
 
 
@@ -114,15 +114,15 @@ A tabela completa está em \[`data/rastreabilidade\_imagens.md`](data/rastreabil
 
 
 
-\---
+---
 
 
 
-\## Execução do Pipeline (Etapa 1: Etapas 2, 3 e 4)
+## Execução do Pipeline (Etapa 1: Etapas 2, 3 e 4)
 
 
 
-\### 1. Ambiente virtual
+### 1. Ambiente virtual
 
 
 
@@ -138,7 +138,7 @@ pip install numpy matplotlib opencv-python
 
 
 
-\### 2. Executar módulos via CLI
+### 2. Executar módulos via CLI
 
 
 
@@ -178,7 +178,7 @@ pip install numpy matplotlib opencv-python
 
 
 
-\### 3. Interface de entrega (`uint8`, `0–255`) para Thresholding e Morfologia
+### 3. Interface de entrega (`uint8`, `0–255`) para Thresholding e Morfologia
 
 
 
